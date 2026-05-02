@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>HTML Document</title>
+</head>
+<body>
+    <h1>Hello World !</h1>
+
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+
+    <p>This is paragraph</p>
+
+    <!--  This is a comment. shortcut for comment is ctrl + /  -->
+
+
+    <a href="https://www.google.com">This is a link to google</a>   <!--relative link-->
+    <br>
+    <a href="/hello.html">This is a link to hello.html</a>  <!--absolute link-->
+    <br>
+
+    <!--image tag-->
+    <img src="./sampleimg.jpg" alt="A bird" height="100" width="150">  
+    
+    <hr /> <!--horizontal line--> <hr>
+    <br /> <!--line break--> <br>
+
+    <b>Bold Text</b>
+    <br>
+    <i>Italic Text</i>
+    <br>
+    <u>Underline Text</u>
+    <br>
+    <strong>Strong Text</strong> <!--same as bold but with semantic meaning-->
+    <br>
+    <em>Emphasized Text</em> <!--same as italic but with semantic meaning-->
+    <br>
+    <mark>Marked Text</mark> <!--highlighted text-->
+    <br>
+
+    <big>Big Text</big>
+    <br>
+    <small>Small Text</small>
+    <br>
+    <code>Code Text</code>
+    <br>
+    <del>Deleted Text</del>
+    <br>
+    <ins>Inserted Text</ins> <!--same as underline but with semantic meaning-->
+    <br>
+    <br>
+
+    <sub>Subscript Text</sub>
+    <br>
+    H<sub>2</sub>O 
+    <br>
+    <sup>Superscript Text</sup>
+    <br>
+    E = mc<sup>2</sup>
+    <br>
+
+    <P>Lorem ipsum dolor sit amet consectetur adipisicing         elit. </P><!--spaces are not considered and maintains std format-->
+    
+    <pre>
+    This is preformatted text.
+        It preserves
+            spaces and line breaks.
+    </pre>
+
+    <a href="https://www.google.com/" target="_main"><img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" alt="Google" height=100px ></a>
+        <!-- Image is a link to google homepage and due to target attribute it opens in new tab -->
+
+    <div>
+        <p>This is a paragraph inside a div.<br>Div is a block element which means it takes up the full width available and starts on a new line.</p>
+        <p>Another paragraph inside the same div.</p>
+    </div>
+
+
+    <ul>
+        <li>Unordered List Item 1</li>
+            <ul>
+                <li>Nested Unordered List Item 1</li>
+                <li>Nested Unordered List Item 2</li>
+            </ul>
+        <li>Unordered List Item 2</li>
+        <li>Unordered List Item 3</li>
+    </ul>
+
+    <ol>
+        <li>Ordered List Item 1</li>
+        <li>Ordered List Item 2</li>
+        <ol>
+                <li>Nested Ordered List Item 1</li>
+                <li>Nested Ordered List Item 2</li>
+            </ol>
+        <li>Ordered List Item 3</li>
+    </ol>
+
+
+    <table>
+        <thead> 
+            <caption> Student Details </caption>
+            <tr>
+                <th> Name </th>
+                <th> Roll No </th>
+                <th colspan="2"> More Info </th>
+                <th> kuch toh </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td> Aditya </td>
+                <td> 125 </td>
+                <td > Info 11 </td>
+                <td> Info 12 </td>
+                <td rowspan="2"> row span example </td>
+            </tr>
+            <tr>
+                <td> Rahul </td>
+                <td> 126 </td>
+                <td> info 21</td>
+                <td> Info 22 </td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5"> This is the footer of the table </td>
+            </tr>
+    </table>
+
+    <br> <br>
+    <b>Form Example:</b>
+    <form action="/submit.php" method="post">
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username">
+        <br>
+        
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password">
+        <br><br>
+
+        <label for="101">
+            <input type="checkbox" id="101" name="subscribe" value="newsletter">
+            Subscribe to newsletter
+        </label>
+        <br><br>
+        
+        <label for="102">
+            <input type="radio" id="102" name="gender" value="male">
+            Male
+        </label>
+        <br>
+        <label for="103">
+            <input type="radio" id="103" name="gender" value="female">
+            Female
+        </label>
+        <br> <br>
+
+        <label for="city">Select your city</label>
+        <select name="city" id="city">
+            <option value="Delhi">Delhi</option>
+            <option value="Banglore">Banglore</option>
+            <option value="Pune">Pune</option>
+            <option value="Mumbai">Mumbai</option>
+I       </select>
+        <br><br>
+
+        <label for="FB">Feedback:</label>
+        <textarea name="feedback" id="FB" rows="4" cols="50" placeholder="Enter your feedback here...">
+        feedback    
+        </textarea>
+        <br><br>
+
+        <label for="happy">How happy are you today?</label>
+        <input type="range" min="0" max="100" name="happy" id="happy" />
+        <br><br>
+
+        <input type="submit" value="Submit" >
+        <input type="reset" value="Reset">
+    </form>
+
+    <br>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=pGUnHEXxDzEvXgAr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="560" height="315" src="https://www.wikipedia.org/"></iframe>
+
+    <video src="stick_bug_meme_360P.mp4" width="320" height="240" controls>
+        Your browser does not support the video tag.
+    </video>
+
+    <audio src="Nice_meme_256kbps.webm" controls>
+        Your browser does not support the audio element.
+    </audio>
+    
+    <br> <br>
+
+    <form action="https://www.youtube.com/results">
+        <label for="search">Search YouTube:</label>
+        <input type="text" id="search" name="search_query" placeholder="Enter search term">
+        <input type="submit" value="Search">
+    </form>
+    <!-- This form redirects to YouTube search results based on user input.
+        I have implemented this using url pattern recognition which contains name and value pair in url.
+        By recognizing the "search_query=searched" which is (name)=(value). 
+        I made input element have name="search_query" and the value =text (searched input) -->
+
+</body>
+</html>
+
+
+<!--This is an exp understand if a html file can contain multiple html tags to it.
+    And it was a success.-->
+
+<hr> <hr>
+<html>
+<head>
+    <title>My First Web Page</title>
+</head>
+<body>
+    <h1>Welcome to My Web Page</h1>
+    <p>This is a paragraph of text on my first web page.</p>
+
+    <header>
+        <h2>This is the header section</h2>
+    </header>
+    <main>
+        <p>This is the main content section</p>
+        <section>
+            <h3>Section Title</h3>
+            <p>This is a section within the main content.</p>
+        </section>
+
+        <article>
+            <h3>Article Title</h3>
+            <p>This is an article within the main content.</p>
+        </article>
+
+        <aside>
+            <h3>Aside Title</h3>
+            <p>This is an aside section with additional information.</p>
+        </aside>
+
+        
+
+
+    </main>
+    <footer>
+        <p>This is the footer section</p>
+    </footer>
+</body>
+</html>
